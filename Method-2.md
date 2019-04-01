@@ -3,7 +3,7 @@ This method requires that the SEM images have a white bar and a scale inside.
 1. Import the image/images from the File menu, Import Image. If you just opened InstanScale you can also cick ReadScale (this will not work if an image has already been imported).
 
 <p align="center">
-<img src="https://i.imgur.com/msbZXkp.png" width="500">
+<img src="https://i.imgur.com/msbZXkp.png" width="400">
 </p>
 
 <p align="center">
@@ -43,4 +43,5 @@ For the last three the manual checkbox must be checked.
 <p align="center">
 <img src="https://i.imgur.com/TxF2WEV.png?1" width="700">
 </p>
- 
+
+When all images are saved, a pop up window will appear.

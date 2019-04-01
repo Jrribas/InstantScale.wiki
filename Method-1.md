@@ -52,3 +52,4 @@ For the last three the manual checkbox must be checked.
 <img src="https://i.imgur.com/TxF2WEV.png?1" width="700">
 </p>
 
+When all images are saved, a pop-up window will appear.

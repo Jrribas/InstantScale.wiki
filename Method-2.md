@@ -17,7 +17,7 @@ Tip: When selecting several images only the first one is shown but all will be p
 2. **Don't** click the Read Scale button. In this method all values must be inserted by the user. To find the scale bar size in pixels a program such as the ImageJ must be used.
 
 <p align="center">
-<img src="https://i.imgur.com/jRmdAmD.png?1" width="700">
+<img src="https://i.imgur.com/zGEwPiY.png?1" width="700">
 </p>
 
 As can be seen the progress bar is **not** full, meaning that all values were inserted by the user. Only after all values are inserted click Preview.
@@ -27,7 +27,7 @@ Tip: The target value is not necessary to the Preview to work.
 3. Click the Preview button.
 
 <p align="center">
-<img src="https://i.imgur.com/bZiClvx.png?1" width="700">
+<img src="https://i.imgur.com/EfQriz2.png?1" width="700">
 </p>
 
 The image on the left will appear in the right without the white bar and with the new scale.

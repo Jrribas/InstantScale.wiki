@@ -17,13 +17,13 @@ The several widgets are listed below:
 1. **Read Scale**. This will try to measure the white bar height, the scale bar size and read the scale number.
 2. **Progress bar**. Shows the progress of the tasks described before.
 3. **Manual**. Let's users change all parameters that are normally locked.
-4. **Value**.The scale number read will be shown or inserted here.
+4. **Value**. The scale number read will be shown or inserted here.
 5. **Scale size**. The scale bar size (in pixels) will be shown or inserted here.
 6. **White bar**. The white bar size (in percentage relative to the image) will be shown or inserted here.
-7. **Target Value**. If a specific  scale number is necessary insert its value here.
+7. **Target Value**. If a specific scale number is necessary insert its value here.
 8. **Preview**. Crops the original image and adds the new scale.
-9. **Size of Scale**. Size of the new scale. This number has no specific relation to the image. The size when choosing the number "5" (for example) its the same for all images. Although the scale number can vary if a target value is not choosen and the original images have different scale numbers.
-10. **Contrast**. This value is obtained throught the  [ W3C Recommendations](https://www.w3.org/TR/WCAG20/#relativeluminancedef) formula of Luminance. A value of 7 is recommended for better readability.
+9. **Size of Scale**. Size of the new scale. This number has no specific relation to the image. The size when choosing the number "5" (for example) it’s the same for all images. Although the scale number can vary if a target value is not chosen and the original images have different scale numbers.
+10. **Contrast**. This value is obtained through the  [ W3C Recommendations](https://www.w3.org/TR/WCAG20/#relativeluminancedef) formula of Luminance. A value of 7 is recommended for better readability.
 
-Below there are two methods of using InstantScale. The method 1 assumes that a white bar can be located and the scale is located at its left or right. If a white bar doesn't exist, you have to use the method 2.
+Below there are two methods of using InstantScale. The method 1 assumes that a white bar can be located, and the scale is located at its left or right. If a white bar doesn't exist, you must use the method 2.
 

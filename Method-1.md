@@ -1,6 +1,6 @@
 This method requires that the SEM images have a white bar and a scale inside.
 
-1. Import the image/images from the File menu, Import Image. If you just opened you can also cick ReadScale (this will not work if an image has already been imported).
+1. Import the image/images from the File menu, Import Image. If you just opened InstanScale you can also cick ReadScale (this will not work if an image has already been imported).
 
 <p align="center">
 <img src="https://i.imgur.com/msbZXkp.png" width="700">

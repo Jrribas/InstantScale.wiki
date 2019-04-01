@@ -40,7 +40,7 @@ The image on the left will appear in the right without the white bar and with th
 
 For the last three the manual checkbox must be checked.
 
-5. To save the images, click Save as in the File menu and select the folder where a new folder (images with new scale) will be created will the new images inside.
+5. To save the images, click "Save as" in the File menu and select the folder where a new folder (images with new scale) will be created will the new images inside.
 
 <p align="center">
 <img src="https://i.imgur.com/CAfAXcm.png" width="700">

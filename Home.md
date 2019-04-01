@@ -25,8 +25,5 @@ The several widgets are listed below:
 9. **Size of Scale**. Size of the new scale. This number has no specific relation to the image. The size when choosing the number "5" (for example) its the same for all images. Although the scale number can vary if a target value is not choosen and the original images have different scale numbers.
 10. **Contrast**. This value is obtained throught the  [ W3C Recommendations](https://www.w3.org/TR/WCAG20/#relativeluminancedef) formula of Luminance. A value of 7 is recommended for better readability.
 
-Below there are two methods of using InstantScale. The method 1 assumes that a white bar can be located and the scale is located at its left or right. If a white doesn't exist, you have to use the method 2.
+Below there are two methods of using InstantScale. The method 1 assumes that a white bar can be located and the scale is located at its left or right. If a white bar doesn't exist, you have to use the method 2.
 
-
-## Method 2 
-Random images with a scale on the bottom of the screen

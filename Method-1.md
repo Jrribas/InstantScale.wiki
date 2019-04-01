@@ -3,10 +3,16 @@ This method requires that the SEM images have a white bar and a scale inside.
 1. Import the image/images from the File menu, Import Image. If you just opened InstanScale you can also cick ReadScale (this will not work if an image has already been imported).
 
 <p align="center">
-<img src="https://i.imgur.com/msbZXkp.png" width="700">
+<img src="https://i.imgur.com/msbZXkp.png" width="400">
+</p>
+
+<p align="center">
+<img src="https://i.imgur.com/gIiu8kJ.png?1" width="350"><img src="https://i.imgur.com/71Tsxhg.png?1" width="350">
 </p>
 
 The image will appear in the left canvas.
+
+**Tip:** When selecting several images only the first one is shown but all will be processed after the Save as is clicked.
 
 2. Click the Read Scale button.
 

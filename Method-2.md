@@ -12,6 +12,8 @@ This method requires that the SEM images have a white bar and a scale inside.
 
 The image will appear in the left canvas.
 
+Tip: When selecting several images only the first one is shown but all will be processed after the Save as is clicked.
+
 2. **Don't** click the Read Scale button. In this method all values must be inserted by the user. To find the scale bar size in pixels a program such as the ImageJ must be used.
 
 <p align="center">

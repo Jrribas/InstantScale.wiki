@@ -1,6 +1,6 @@
 This method requires that the SEM images have a white bar and a scale inside.
 
-1. Import the image/images from the File menu, Import Image. If you just opened InstanScale you can also cick ReadScale (this will not work if an image has already been imported).
+1. Import the image/images from the File menu, Import Image. If you just opened InstanScale you can also click ReadScale (this will not work if an image has already been imported).
 
 <p align="center">
 <img src="https://i.imgur.com/msbZXkp.png" width="400">
@@ -33,7 +33,7 @@ Tip: The target value is not necessary to the Preview to work.
 The image on the left will appear in the right without the white bar and with the new scale.
 
 4. Now you can tailor the new image/scale at your own taste. You can:
-* Choose the new scale bar colors;
+* Choose the new scale bar colours;
 * Alter the values obtained in Readscale if they are wrong;
 * Crop even further the image (max 50%)
 * Choose a specific target scale number.
@@ -46,4 +46,4 @@ For the last three the manual checkbox must be checked.
 <img src="https://i.imgur.com/CAfAXcm.png" width="700">
 </p>
 
-When all images are saved, a pop up window will appear.
+When all images are saved, a pop-up window will appear.

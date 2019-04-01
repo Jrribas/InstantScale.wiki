@@ -1,4 +1,3 @@
-# Method 1 
 This method requires that the SEM images have a white bar and a scale inside.
 
 1. Import the image/images from the File menu, Import Image. If you just opened you can also cick ReadScale (this will not work if an image has already been imported).
@@ -15,19 +14,28 @@ The image will appear in the left canvas.
 <img src="https://i.imgur.com/kxt9dc9.png?1" width="700">
 </p>
 
-As can be seen the progress bar is full, meaning that all values could be determined and are displayed.
+As can be seen the progress bar is full, meaning that all values could be determined and are displayed. 
 
-Tip: Sometimes the progress bar will stuck momentarilly at 75%. This is normal, just means its taking a bit longer to read the scale number. It could take up to a maximum of 1/2 min per image.
+**Tip:** Sometimes the progress bar will stuck momentarilly at 75%. This is normal, just means its taking a bit longer to read the scale number. It could take up to a maximum of 1/2 min per image.
+
+If for some reason the values obtained are wrong you can change them by clicking manual. Remenber that if the button Read Scale is clicked the changes will be reversed.
+
+<p align="center">
+<img src="https://i.imgur.com/TuqxGai.png?1" width="700">
+</p>
 
 3. Click the Preview button.
 
 <p align="center">
-<img src="https://i.imgur.com/kxt9dc9.png?1" width="700">
+<img src="https://i.imgur.com/bZiClvx.png?1" width="700">
 </p>
 
 The image on the left will appear in the right without the white bar and with the new scale.
 
-4. Now you can change 
+4. Now you can tailor the new image/scale at your own taste. You can:
+* Choose the new scale bar colors;
+* Alter the values obtained in Readscale if they are wrong;
+* Crop even further the image (max 50%)
+* Choose a specific target scale number.
 
-5.
-
+For the last three the manual checkbox must be checked.

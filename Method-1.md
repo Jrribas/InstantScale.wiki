@@ -1,6 +1,6 @@
 This method requires that the SEM images have a white bar and a scale inside.
 
-1. Import the image/images from the File menu, Import Image. If you just opened InstanScale you can also cick ReadScale (this will not work if an image has already been imported).
+1. Import the image/images from the File menu, Import Image. If you just opened InstanScale you can also click ReadScale (this will not work if an image has already been imported).
 
 <p align="center">
 <img src="https://i.imgur.com/msbZXkp.png" width="400">
@@ -22,9 +22,9 @@ The image will appear in the left canvas.
 
 As can be seen the progress bar is full, meaning that all values could be determined and are displayed. 
 
-**Tip:** Sometimes the progress bar will stuck momentarilly at 75%. This is normal, just means its taking a bit longer to read the scale number. It could take up to a maximum of 1/2 min per image.
+**Tip:** Sometimes the progress bar will stuck momentarily at 75%. This is normal, just means its taking a bit longer to read the scale number. It could take up to a maximum of 1/2 min per image.
 
-If for some reason the values obtained are wrong you can change them by clicking manual. Remenber that if the button Read Scale is clicked the changes will be reversed.
+If for some reason the values obtained are wrong you can change them by clicking manual. Remember that if the button Read Scale is clicked the changes will be reversed.
 
 <p align="center">
 <img src="https://i.imgur.com/TuqxGai.png?1" width="700">
@@ -51,4 +51,4 @@ For the last three the manual checkbox must be checked.
 <p align="center">
 <img src="https://i.imgur.com/TxF2WEV.png?1" width="700">
 </p>
- 
+

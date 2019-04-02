@@ -1,5 +1,5 @@
 ## Download
-Click the InstantScale-2.0.msi link and wait for the file to download.
+Go to https://github.com/Jrribas/InstantScale/releases and download the InstantScale-2.0.msi file.
 
 <p align="center">
 <img src="https://i.imgur.com/d5cTR7o.png" width="400">

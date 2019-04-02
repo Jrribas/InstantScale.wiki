@@ -9,7 +9,7 @@ Click the InstantScale-2.0.msi link and wait for the file to download.
 Execute the InstantScale-2.0.msi, choose the instalation path (default is C:\Program Files\InstantScale) and wait till it finishes. Click Finish.
 
 <p align="center">
-<img src="https://i.imgur.com/rHSGQHc.png?1" width="350"><img src="https://i.imgur.com/RLm2CNp.png" width="350">
+<img src="https://i.imgur.com/rHSGQHc.png?1" width="350"><img src="https://i.imgur.com/RLm2CNp.png?1" width="350">
 </p>
 
 ## Prepare to run as Administrator

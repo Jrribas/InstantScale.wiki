@@ -3,7 +3,7 @@ This method requires that the SEM images have a white bar and a scale inside.
 1. Import the image/images from the File menu, Import Image.
 
 <p align="center">
-<img src="https://i.imgur.com/msbZXkp.png" width="400">
+<img src="https://i.imgur.com/tFXetxE.png" width="400">
 </p>
 
 <p align="center">

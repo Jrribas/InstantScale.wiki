@@ -43,7 +43,13 @@ The image on the left will appear in the right without the white bar and with th
 5. To save the images, click "Save as" in the File menu and select the folder where a new folder (images with new scale) will be created will the new images inside.
 
 <p align="center">
-<img src="https://imgur.com/TxF2WEV" width="700">
+<img src="https://i.imgur.com/TxF2WEV.png?1" width="700">
 </p>
 
 When all images are saved, a pop-up window will appear.
+
+<p align="center">
+<img src="https://i.imgur.com/fLjYU67.png" width="700">
+</p>
+
+6. Images are saved in a folder named "Images with new scale" in the folder selected.

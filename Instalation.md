@@ -9,7 +9,7 @@ Go to https://github.com/Jrribas/InstantScale/releases and download the InstantS
 Execute the InstantScale-2.0.msi, choose the instalation path (default is C:\Program Files\InstantScale) and wait till it finishes. Click Finish.
 
 <p align="center">
-<img src="https://i.imgur.com/rHSGQHc.png?1" width="350"><img src="https://i.imgur.com/RLm2CNp.png?1" width="380">
+<img src="https://i.imgur.com/rHSGQHc.png?1" width="350"><img src="https://i.imgur.com/RLm2CNp.png?1" width="350">
 </p>
 
 ## Prepare to run as Administrator

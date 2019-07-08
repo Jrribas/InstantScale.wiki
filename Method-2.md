@@ -5,7 +5,7 @@ This method requires that the SEM images have a white bar and a scale inside.
 **Important** If several images are selected, because this is not the automatic method, all images will have the same scale bar size and scale number.
 
 <p align="center">
-<img src="https://i.imgur.com/msbZXkp.png" width="400">
+<img src="https://i.imgur.com/tFXetxE.png" width="400">
 </p>
 
 <p align="center">

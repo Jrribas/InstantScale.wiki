@@ -16,16 +16,30 @@ The image will appear in the left canvas.
 
 **Tip**: When selecting several images only the first one is shown but all will be processed after the Save as is clicked.
 
-2. **Don't** click the Read Scale button. In this method all values must be inserted by the user. To find the scale bar size in pixels click the Ruler windows button.
+2. **Don't** click the Read Scale button. In this method all values must be inserted by the user. To find the scale bar size in pixels check manual and click Ruler windows button.
 
 <p align="center">
-<img src="https://i.imgur.com/zGEwPiY.png?1" width="700">
+<img src="https://i.imgur.com/6WAlS4y.png" width="700">
 </p>
 
-3. Fill the rest of the parameters.
+3. Click ruler button, and folow the steps below:
+- Drag the yellow ruler with the gray icon on the left (1) to the begining of the scale bar on the image;
+- Use the right gray icon (2) to increase the size of the yellow ruler, if needed;
+- Click in the yellow ruller (on the tellow part) when the vertical black line (the one that follows the mouse) is on the end of the scale bar:
+- Right click to close the yellow ruler;
+- Close the ruler window. 
 
 <p align="center">
-<img src="https://i.imgur.com/zGEwPiY.png?1" width="700">
+<img src="https://i.imgur.com/lVzWKwg.png" width="700">
+</p>
+<p align="center">
+<img src="https://i.imgur.com/oL9Ko7L.png" width="700">
+</p>
+
+4. Fill the rest of the parameters.
+
+<p align="center">
+<img src="https://i.imgur.com/t6IsEPn.png" width="700">
 </p
 
 The image on the left will appear in the right without the white bar and with the new scale.
@@ -43,3 +57,9 @@ The image on the left will appear in the right without the white bar and with th
 </p>
 
 When all images are saved, a pop-up window will appear.
+
+<p align="center">
+<img src="https://i.imgur.com/fLjYU67.png" width="700">
+</p>
+
+7. Images are saved in a folder named "Images with new scale" in the folder selected.

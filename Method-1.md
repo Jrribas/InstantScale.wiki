@@ -55,3 +55,7 @@ For the last three the manual checkbox must be checked.
 </p>
 
 When all images are saved, a pop-up window will appear.
+
+<p align="center">
+<img src="https://i.imgur.com/fLjYU67.png" width="700">
+</p>

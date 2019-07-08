@@ -59,3 +59,5 @@ When all images are saved, a pop-up window will appear.
 <p align="center">
 <img src="https://i.imgur.com/fLjYU67.png" width="700">
 </p>
+
+6. Images are saved in a folder named "Images with new scale" in the folder where the original images are.

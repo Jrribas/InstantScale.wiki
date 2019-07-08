@@ -10,7 +10,7 @@ As can be seen in the images below the images saved in the SEM come with a big w
 The program after installed and opened will show a window as represented in the image below.
 
 <p align="center">
-<img src="https://imgur.com/6Mvcgfq" width="700">
+<img src="https://i.imgur.com/6Mvcgfq.png" width="700">
 </p>
 The several widgets are listed below:
 
